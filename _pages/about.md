@@ -9,15 +9,15 @@ redirect_from:
 ---
 
 <p align="justify">
-  I am a PhD candidate in Software Engineering at <a href="https://www.tju.edu.cn/">Tianjin University</a>. My research focuses on efficient large-model computing, including GPU kernel co-location, LLM reinforcement-learning systems, and heterogeneous resource management.
+  I am a PhD candidate in Software Engineering at <a href="https://www.tju.edu.cn/">Tianjin University</a>, where I also completed my master's degree under the supervision of <a href="https://clouduv.cn/en/">Prof. Laiping Zhao (赵来平)</a>. I received my bachelor's degree in Software Engineering from Zhengzhou University. My research focuses on AI infrastructure, including LLM reinforcement-learning systems (TC 2026), GPU kernel optimization for LLM inference systems (HPCA 2026), heterogeneous resource management, and serverless computing (EuroSys 2026).
 </p>
 
 <h2 id="education">Education</h2>
 
 <ul>
-  <li><strong>2023.09–present</strong> PhD Candidate in Software Engineering, Tianjin University.</li>
-  <li><strong>2020.09–2023.06</strong> Master of Engineering, Tianjin University.</li>
-  <li><strong>2016.09–2020.06</strong> Bachelor of Engineering, Zhengzhou University.</li>
+  <li><strong>2023.09–present</strong> PhD candidate, Software Engineering, Tianjin University.</li>
+  <li><strong>2020.09–2023.06</strong> Master's degree, Software Engineering, Tianjin University.</li>
+  <li><strong>2016.09–2020.06</strong> Bachelor's degree, Software Engineering, Zhengzhou University.</li>
 </ul>
 
 <h2 id="publications">Publications</h2>
@@ -46,12 +46,17 @@ redirect_from:
 
 </div>
 
-<h2 id="internships">Career and Internships</h2>
+<h2 id="career">Career</h2>
 
 <ul>
-  <li><strong>Coming soon</strong> ByteDance, Global Frontier Tech Recruitment Program（前沿技术领域人才计划）.</li>
-  <li><strong>2026.05–2026.09</strong> Tencent AIPD, Qingyun Program.</li>
-  <li><strong>2024.07–2024.10</strong> Distributed Parallel Computing Laboratory, 2012 Labs, Huawei, Shenzhen.</li>
+  <li><strong>Coming soon</strong> ByteDance, Global Frontier Tech Recruitment Program (前沿技术领域人才计划).</li>
+</ul>
+
+<h2 id="internships">Internships</h2>
+
+<ul>
+  <li><strong>2026.05–2026.09</strong> AIPD, Tencent, Qingyun Program (summer internship).</li>
+  <li><strong>2024.07–2024.10</strong> Distributed Parallel Computing Laboratory, 2012 Labs, Huawei, Shenzhen (regular internship).</li>
 </ul>
 
 <h2 id="awards">Honors and Awards</h2>

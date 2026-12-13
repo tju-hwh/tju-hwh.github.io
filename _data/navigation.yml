@@ -4,6 +4,8 @@ main:
     url: /#education
   - title: "Publications"
     url: /#publications
+  - title: "Career"
+    url: /#career
   - title: "Internships"
     url: /#internships
   - title: "Awards"

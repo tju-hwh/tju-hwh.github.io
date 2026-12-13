@@ -6,15 +6,15 @@ author_profile: true
 ---
 
 <p align="justify">
-  我是天津大学软件工程专业博士研究生，主要研究面向大模型计算的高效系统，包括 GPU 算子混部、大语言模型强化学习系统和异构资源管理。
+  我是天津大学软件工程专业博士研究生，硕士阶段也就读于天津大学，导师为<a href="https://clouduv.cn/en/">赵来平教授</a>。本科毕业于郑州大学软件工程专业。我的研究方向为 AI 基础设施，包括大语言模型强化学习系统（TC 2026）、大语言模型推理系统的 GPU 算子优化（HPCA 2026）、异构资源管理以及无服务器计算（EuroSys 2026）。
 </p>
 
 <h2 id="education">教育经历</h2>
 
 <ul>
   <li><strong>2023.09–至今</strong> 天津大学，软件工程专业，博士研究生。</li>
-  <li><strong>2020.09–2023.06</strong> 天津大学，工学硕士。</li>
-  <li><strong>2016.09–2020.06</strong> 郑州大学，工学学士。</li>
+  <li><strong>2020.09–2023.06</strong> 天津大学，软件工程专业，硕士。</li>
+  <li><strong>2016.09–2020.06</strong> 郑州大学，软件工程专业，学士。</li>
 </ul>
 
 <h2 id="publications">学术论文</h2>
@@ -43,12 +43,17 @@ author_profile: true
 
 </div>
 
-<h2 id="internships">职业与实习经历</h2>
+<h2 id="career">职业经历</h2>
 
 <ul>
-  <li><strong>即将加入</strong> 字节跳动，前沿技术领域人才计划。</li>
-  <li><strong>2026.05–2026.09</strong> 腾讯 AIPD，青云计划。</li>
-  <li><strong>2024.07–2024.10</strong> 华为 2012 实验室分布式并行计算实验室，深圳。</li>
+  <li><strong>即将加入</strong> 字节跳动，Global Frontier Tech Recruitment Program（前沿技术领域人才计划）。</li>
+</ul>
+
+<h2 id="internships">实习经历</h2>
+
+<ul>
+  <li><strong>2026.05–2026.09</strong> AIPD，腾讯，青云计划（暑期实习）。</li>
+  <li><strong>2024.07–2024.10</strong> 分布式并行计算实验室，华为 2012 实验室，深圳（日常实习）。</li>
 </ul>
 
 <h2 id="awards">获奖情况</h2>
