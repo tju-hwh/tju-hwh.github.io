@@ -15,6 +15,11 @@
             {% endif %}
             <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}">{{ link.title }}</a></li>
           {% endfor %}
+          {% if page.lang == "zh" %}
+            <li class="masthead__menu-item"><a href="{{ base_path }}/">English</a></li>
+          {% else %}
+            <li class="masthead__menu-item"><a href="{{ base_path }}/zh/">中文</a></li>
+          {% endif %}
         </ul>
         <ul class="hidden-links hidden"></ul>
       </nav>

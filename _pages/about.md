@@ -1,5 +1,6 @@
 ---
 permalink: /
+lang: en
 title: "About me"
 author_profile: true
 redirect_from:
@@ -21,21 +22,19 @@ redirect_from:
 
 <h2 id="publications">Publications</h2>
 
-<p><em>Wenhao Huang</em> is bolded. The list is ordered by publication year.</p>
-
 <div class="publications">
 
 <h3>2026</h3>
 
-<p><strong>[1]</strong> <strong>Wenhao Huang</strong>, et al. <em>μShare: Non-Intrusive Kernel Co-Locating on NVIDIA GPUs.</em> IEEE International Symposium on High-Performance Computer Architecture (HPCA), 2026. <strong>(First author)</strong></p>
+<p><strong>[1]</strong> <strong>Wenhao Huang</strong>, et al. <em>μShare: Non-Intrusive Kernel Co-Locating on NVIDIA GPUs.</em> IEEE International Symposium on High-Performance Computer Architecture (HPCA), 2026.</p>
 
-<p><strong>[2]</strong> <strong>Wenhao Huang</strong>, Yuhao Zhang, Laiping Zhao, Yiming Li, Yichi Chen, Yanjie Wang, Fupeng Li, Yihan Wang, Zhihang Tang, Deze Zeng, and Keqiu Li. <em>Make the Parallel Truly Parallel: Interleaving Parallel ZeRO-DP for RLHF Training with ZeroFuse.</em> IEEE Transactions on Computers (TC), 2026. <strong>(First author)</strong></p>
+<p><strong>[2]</strong> <strong>Wenhao Huang</strong>, Yuhao Zhang, Laiping Zhao, Yiming Li, Yichi Chen, Yanjie Wang, Fupeng Li, Yihan Wang, Zhihang Tang, Deze Zeng, and Keqiu Li. <em>Make the Parallel Truly Parallel: Interleaving Parallel ZeRO-DP for RLHF Training with ZeroFuse.</em> IEEE Transactions on Computers (TC), 2026.</p>
 
 <p><strong>[3]</strong> Yan-Jie Wang, <strong>Wenhao Huang</strong>, Yi-Ming Li, Yi-Han Hu, and Lai-Ping Zhao. <em>ReclaimRL: Efficient Tail-Batched RL Rollout via Waste Reduction and Rebalancing.</em> IEEE International Conference on Joint Cloud Computing (JCC), 2026.</p>
 
 <p><strong>[4]</strong> Yiming Li, Laiping Zhao, Zhiyuan Su, Guowei Liu, <strong>Wenhao Huang</strong>, Kang Chen, Zhaolin Duan, Jingjie Zong, Wenxin Li, Deze Zeng, Dong Zhang, and Wenyu Qu. <em>iRoute: Local Routing Table-based Workflow Management in Serverless Computing.</em> European Conference on Computer Systems (EuroSys), 2026.</p>
 
-<p><strong>[5]</strong> <strong>Wenhao Huang</strong>, Fupeng Li, Laiping Zhao, Yeju Zhou, and Keqiu Li. <em>Millisecond-Level Interference-Aware Scheduling for Multi-Inference Co-Location on Ascend NPUs.</em> IFIP International Conference on Network and Parallel Computing (NPC 2025), Lecture Notes in Computer Science, vol. 16306, pp. 303–314, 2026. <strong>(First author)</strong></p>
+<p><strong>[5]</strong> <strong>Wenhao Huang</strong>, Fupeng Li, Laiping Zhao, Yeju Zhou, and Keqiu Li. <em>Millisecond-Level Interference-Aware Scheduling for Multi-Inference Co-Location on Ascend NPUs.</em> IFIP International Conference on Network and Parallel Computing (NPC 2025), Lecture Notes in Computer Science, vol. 16306, pp. 303–314, 2026.</p>
 
 <h3>2023</h3>
 
@@ -47,12 +46,12 @@ redirect_from:
 
 </div>
 
-<h2 id="internships">Internships and Career</h2>
+<h2 id="internships">Career and Internships</h2>
 
 <ul>
-  <li><strong>2024.07–2024.10</strong> Distributed Parallel Computing Laboratory, 2012 Labs, Huawei, Shenzhen.</li>
-  <li><strong>2026.05–2026.09</strong> Tencent AIPD, Qingyun Program.</li>
   <li><strong>Coming soon</strong> ByteDance, Global Frontier Tech Recruitment Program（前沿技术领域人才计划）.</li>
+  <li><strong>2026.05–2026.09</strong> Tencent AIPD, Qingyun Program.</li>
+  <li><strong>2024.07–2024.10</strong> Distributed Parallel Computing Laboratory, 2012 Labs, Huawei, Shenzhen.</li>
 </ul>
 
 <h2 id="awards">Honors and Awards</h2>
