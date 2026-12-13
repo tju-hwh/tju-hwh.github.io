@@ -6,7 +6,7 @@ author_profile: true
 ---
 
 <p align="justify">
-  我是天津大学软件工程专业博士研究生，硕士阶段也就读于天津大学，导师为<a href="https://clouduv.cn/en/">赵来平教授</a>。本科毕业于郑州大学软件工程专业。我的研究方向为 AI 基础设施，包括大语言模型强化学习系统（TC 2026）、大语言模型推理系统的 GPU 算子优化（HPCA 2026）、异构资源管理以及无服务器计算（EuroSys 2026）。
+  我是天津大学软件工程专业博士研究生，硕士阶段也就读于天津大学，导师为<a href="https://clouduv.cn/en/">赵来平教授</a>。本科毕业于郑州大学软件工程专业。我的研究方向为 AI 基础设施，包括大语言模型强化学习系统（TC 2026）、大语言模型推理系统的 GPU 算子优化（HPCA 2026）、异构资源管理以及无服务器计算（EuroSys 2026）。我将通过前沿技术领域人才计划加入字节跳动。
 </p>
 
 <h2 id="education">教育经历</h2>
@@ -23,7 +23,7 @@ author_profile: true
 
 <h3>2026</h3>
 
-<p><strong>[1]</strong> <strong>Wenhao Huang</strong> 等. <em>μShare: Non-Intrusive Kernel Co-Locating on NVIDIA GPUs.</em> IEEE International Symposium on High-Performance Computer Architecture (HPCA), 2026.</p>
+<p><strong>[1]</strong> Wenhao Huang，Zhaolin Duan，Laiping Zhao，Yuhao Zhang，Yanjie Wang，Yiming Li，Yihan Wang，Yichi Chen，Zhihang Tang，Kang Chen，Deze Zeng，Wenxin Li，Keqiu Li. <em>μShare: Non-Intrusive Kernel Co-Locating on NVIDIA GPUs.</em> IEEE International Symposium on High-Performance Computer Architecture (HPCA), 2026。</p>
 
 <p><strong>[2]</strong> <strong>Wenhao Huang</strong>，Yuhao Zhang，Laiping Zhao，Yiming Li，Yichi Chen，Yanjie Wang，Fupeng Li，Yihan Wang，Zhihang Tang，Deze Zeng，Keqiu Li. <em>Make the Parallel Truly Parallel: Interleaving Parallel ZeRO-DP for RLHF Training with ZeroFuse.</em> IEEE Transactions on Computers (TC), 2026.</p>
 
@@ -46,14 +46,14 @@ author_profile: true
 <h2 id="career">职业经历</h2>
 
 <ul>
-  <li><strong>即将加入</strong> 字节跳动，Global Frontier Tech Recruitment Program（前沿技术领域人才计划）。</li>
+  <li><strong>即将加入</strong> 字节跳动，前沿技术领域人才计划，工作地点为杭州。</li>
 </ul>
 
 <h2 id="internships">实习经历</h2>
 
 <ul>
-  <li><strong>2026.05–2026.09</strong> AIPD，腾讯，青云计划（暑期实习）。</li>
-  <li><strong>2024.07–2024.10</strong> 分布式并行计算实验室，华为 2012 实验室，深圳（日常实习）。</li>
+  <li><strong>2026.05–2026.09</strong> AIPD，腾讯，青云计划（暑期实习），工作地点为深圳。</li>
+  <li><strong>2024.07–2024.10</strong> 分布式并行计算实验室，华为 2012 实验室（日常实习），工作地点为深圳。</li>
 </ul>
 
 <h2 id="awards">获奖情况</h2>

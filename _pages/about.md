@@ -9,7 +9,7 @@ redirect_from:
 ---
 
 <p align="justify">
-  I am a PhD candidate in Software Engineering at <a href="https://www.tju.edu.cn/">Tianjin University</a>, where I also completed my master's degree under the supervision of <a href="https://clouduv.cn/en/">Prof. Laiping Zhao (赵来平)</a>. I received my bachelor's degree in Software Engineering from Zhengzhou University. My research focuses on AI infrastructure, including LLM reinforcement-learning systems (TC 2026), GPU kernel optimization for LLM inference systems (HPCA 2026), heterogeneous resource management, and serverless computing (EuroSys 2026).
+  I am a PhD candidate in Software Engineering at <a href="https://www.tju.edu.cn/">Tianjin University</a>, where I also completed my master's degree under the supervision of <a href="https://clouduv.cn/en/">Prof. Laiping Zhao (赵来平)</a>. I received my bachelor's degree in Software Engineering from Zhengzhou University. My research focuses on AI infrastructure, including LLM reinforcement-learning systems (TC 2026), GPU kernel optimization for LLM inference systems (HPCA 2026), heterogeneous resource management, and serverless computing (EuroSys 2026). I will join ByteDance through the Global Frontier Tech Recruitment Program.
 </p>
 
 <h2 id="education">Education</h2>
@@ -26,7 +26,7 @@ redirect_from:
 
 <h3>2026</h3>
 
-<p><strong>[1]</strong> <strong>Wenhao Huang</strong>, et al. <em>μShare: Non-Intrusive Kernel Co-Locating on NVIDIA GPUs.</em> IEEE International Symposium on High-Performance Computer Architecture (HPCA), 2026.</p>
+<p><strong>[1]</strong> Wenhao Huang, Zhaolin Duan, Laiping Zhao, Yuhao Zhang, Yanjie Wang, Yiming Li, Yihan Wang, Yichi Chen, Zhihang Tang, Kang Chen, Deze Zeng, Wenxin Li, and Keqiu Li. <em>μShare: Non-Intrusive Kernel Co-Locating on NVIDIA GPUs.</em> IEEE International Symposium on High-Performance Computer Architecture (HPCA), 2026.</p>
 
 <p><strong>[2]</strong> <strong>Wenhao Huang</strong>, Yuhao Zhang, Laiping Zhao, Yiming Li, Yichi Chen, Yanjie Wang, Fupeng Li, Yihan Wang, Zhihang Tang, Deze Zeng, and Keqiu Li. <em>Make the Parallel Truly Parallel: Interleaving Parallel ZeRO-DP for RLHF Training with ZeroFuse.</em> IEEE Transactions on Computers (TC), 2026.</p>
 
@@ -49,19 +49,19 @@ redirect_from:
 <h2 id="career">Career</h2>
 
 <ul>
-  <li><strong>Coming soon</strong> ByteDance, Global Frontier Tech Recruitment Program (前沿技术领域人才计划).</li>
+  <li><strong>Coming soon</strong> I will join ByteDance through the Global Frontier Tech Recruitment Program, based in Hangzhou.</li>
 </ul>
 
 <h2 id="internships">Internships</h2>
 
 <ul>
-  <li><strong>2026.05–2026.09</strong> AIPD, Tencent, Qingyun Program (summer internship).</li>
-  <li><strong>2024.07–2024.10</strong> Distributed Parallel Computing Laboratory, 2012 Labs, Huawei, Shenzhen (regular internship).</li>
+  <li><strong>2026.05–2026.09</strong> AIPD, Tencent, Qingyun Program (summer internship), based in Shenzhen.</li>
+  <li><strong>2024.07–2024.10</strong> Distributed Parallel Computing Laboratory, 2012 Labs, Huawei (regular internship), based in Shenzhen.</li>
 </ul>
 
 <h2 id="awards">Honors and Awards</h2>
 
 <ul>
-  <li><strong>2026</strong> 中国国际大学生创新创业大赛，省赛金牌，晋级国赛。</li>
+  <li><strong>2026</strong> China International College Students' Innovation and Entrepreneurship Competition, provincial gold medal and advancement to the national competition.</li>
   <li><strong>2022</strong> ICPADS 2022 Best Paper Award.</li>
 </ul>
