@@ -9,7 +9,7 @@ redirect_from:
 ---
 
 <p align="justify">
-  I am a PhD candidate in Software Engineering at <a href="https://www.tju.edu.cn/">Tianjin University</a>, where I also completed my master's degree under the supervision of <a href="https://clouduv.cn/en/">Prof. Laiping Zhao (赵来平)</a>. I received my bachelor's degree in Software Engineering from Zhengzhou University. My research focuses on AI infrastructure, including LLM reinforcement-learning systems (TC 2026), GPU kernel optimization for LLM inference systems (HPCA 2026), heterogeneous resource management, and serverless computing (EuroSys 2026). I will join ByteDance through the Global Frontier Tech Recruitment Program.
+  I am a PhD candidate in Software Engineering at <a href="https://www.tju.edu.cn/">Tianjin University</a>, where I also completed my master's degree under the supervision of <a href="https://clouduv.cn/en/">Prof. Laiping Zhao</a>. I received my bachelor's degree in Software Engineering from Zhengzhou University. My research focuses on AI infrastructure, including LLM reinforcement-learning systems (TC 2026), GPU kernel optimization for LLM inference systems (HPCA 2026), heterogeneous resource management, and serverless computing (EuroSys 2026). I will join ByteDance through the Global Frontier Tech Recruitment Program.
 </p>
 
 <h2 id="education">Education</h2>
@@ -26,7 +26,7 @@ redirect_from:
 
 <h3>2026</h3>
 
-<p><strong>[1]</strong> Wenhao Huang, Zhaolin Duan, Laiping Zhao, Yuhao Zhang, Yanjie Wang, Yiming Li, Yihan Wang, Yichi Chen, Zhihang Tang, Kang Chen, Deze Zeng, Wenxin Li, and Keqiu Li. <em>μShare: Non-Intrusive Kernel Co-Locating on NVIDIA GPUs.</em> IEEE International Symposium on High-Performance Computer Architecture (HPCA), 2026.</p>
+<p><strong>[1]</strong> <strong>Wenhao Huang</strong>, Zhaolin Duan, Laiping Zhao, Yuhao Zhang, Yanjie Wang, Yiming Li, Yihan Wang, Yichi Chen, Zhihang Tang, Kang Chen, Deze Zeng, Wenxin Li, and Keqiu Li. <em>μShare: Non-Intrusive Kernel Co-Locating on NVIDIA GPUs.</em> IEEE International Symposium on High-Performance Computer Architecture (HPCA), 2026.</p>
 
 <p><strong>[2]</strong> <strong>Wenhao Huang</strong>, Yuhao Zhang, Laiping Zhao, Yiming Li, Yichi Chen, Yanjie Wang, Fupeng Li, Yihan Wang, Zhihang Tang, Deze Zeng, and Keqiu Li. <em>Make the Parallel Truly Parallel: Interleaving Parallel ZeRO-DP for RLHF Training with ZeroFuse.</em> IEEE Transactions on Computers (TC), 2026.</p>
 

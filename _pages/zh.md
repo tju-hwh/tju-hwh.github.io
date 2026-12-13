@@ -23,7 +23,7 @@ author_profile: true
 
 <h3>2026</h3>
 
-<p><strong>[1]</strong> Wenhao Huang，Zhaolin Duan，Laiping Zhao，Yuhao Zhang，Yanjie Wang，Yiming Li，Yihan Wang，Yichi Chen，Zhihang Tang，Kang Chen，Deze Zeng，Wenxin Li，Keqiu Li. <em>μShare: Non-Intrusive Kernel Co-Locating on NVIDIA GPUs.</em> IEEE International Symposium on High-Performance Computer Architecture (HPCA), 2026。</p>
+<p><strong>[1]</strong> <strong>Wenhao Huang</strong>，Zhaolin Duan，Laiping Zhao，Yuhao Zhang，Yanjie Wang，Yiming Li，Yihan Wang，Yichi Chen，Zhihang Tang，Kang Chen，Deze Zeng，Wenxin Li，Keqiu Li. <em>μShare: Non-Intrusive Kernel Co-Locating on NVIDIA GPUs.</em> IEEE International Symposium on High-Performance Computer Architecture (HPCA), 2026。</p>
 
 <p><strong>[2]</strong> <strong>Wenhao Huang</strong>，Yuhao Zhang，Laiping Zhao，Yiming Li，Yichi Chen，Yanjie Wang，Fupeng Li，Yihan Wang，Zhihang Tang，Deze Zeng，Keqiu Li. <em>Make the Parallel Truly Parallel: Interleaving Parallel ZeRO-DP for RLHF Training with ZeroFuse.</em> IEEE Transactions on Computers (TC), 2026.</p>
 
